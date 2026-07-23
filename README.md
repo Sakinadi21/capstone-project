@@ -13,5 +13,4 @@ This repository contains my capstone project.
 Initial setup completed.
 
 ## Author
-
 Sakiba Belal
